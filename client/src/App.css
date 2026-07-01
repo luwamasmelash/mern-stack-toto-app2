@@ -1,0 +1,120 @@
+/* GENERAL PAGE */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* MAIN HOME CONTAINER */
+.home {
+  width: 100%;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* CREATE FORM */
+.create_form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create_form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.create_form input:focus {
+  border-color: #4a90e2;
+}
+
+.create_form button {
+  padding: 10px 16px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.create_form button:hover {
+  background: #357bd8;
+}
+
+/* EMPTY STATE */
+.empty {
+  text-align: center;
+  color: gray;
+  margin-top: 20px;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* TODO ITEM */
+.todo_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #f9fafc;
+  border: 1px solid #eee;
+  cursor: pointer;
+}
+
+/* LEFT SIDE */
+.todo_left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* TASK TEXT */
+.task_text {
+  font-size: 16px;
+  color: #333;
+}
+
+/* ICONS */
+.icon {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* circle icon */
+.circle {
+  color: #4a90e2;
+}
+
+/* trash icon */
+.trash {
+  color: #e74c3c;
+}
+
+.trash:hover {
+  color: #c0392b;
+}
+.line-through {
+  text-decoration: line-through;
+}
